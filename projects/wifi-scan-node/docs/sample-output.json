@@ -1,0 +1,105 @@
+{
+ "teste": "wifi-scan-node em ESP32 (MicroPython v1.29), placa /dev/ttyACM1",
+ "data": "2026-12-25",
+ "resultado": "todos os endpoints ok",
+ "status": {
+  "ip": "192.168.3.32",
+  "uptime_s": 30,
+  "heap_free": 114464,
+  "scans": 2,
+  "rssi": -44,
+  "networks": 9,
+  "last_scan_age_s": 17
+ },
+ "scan": {
+  "count": 10,
+  "networks": [
+   {
+    "channel": 11,
+    "hidden": false,
+    "ssid": "Starlink Diego",
+    "bssid": "24a4870d4f4c",
+    "rssi": -43,
+    "security": "WPA2-PSK"
+   },
+   {
+    "channel": 6,
+    "hidden": false,
+    "ssid": "Rosildo_FibraOne",
+    "bssid": "e8f8d01b5ec9",
+    "rssi": -71,
+    "security": "WPA2-PSK"
+   },
+   {
+    "channel": 6,
+    "hidden": false,
+    "ssid": "<oculto:5ec9>",
+    "bssid": "eaf8d04b5ec9",
+    "rssi": -71,
+    "security": "WPA2-PSK"
+   },
+   {
+    "channel": 4,
+    "hidden": false,
+    "ssid": "Renan",
+    "bssid": "e0e8e603f094",
+    "rssi": -77,
+    "security": "WPA/WPA2"
+   },
+   {
+    "channel": 1,
+    "hidden": false,
+    "ssid": "dlink-4479",
+    "bssid": "c4e90ae1447a",
+    "rssi": -88,
+    "security": "WPA/WPA2"
+   },
+   {
+    "channel": 11,
+    "hidden": false,
+    "ssid": "fibraone.com.br",
+    "bssid": "bad1d6111d46",
+    "rssi": -89,
+    "security": "WPA2-PSK"
+   },
+   {
+    "channel": 11,
+    "hidden": false,
+    "ssid": "KM Transportes-FibraOnew",
+    "bssid": "b0d1d6111d46",
+    "rssi": -92,
+    "security": "WPA2-PSK"
+   },
+   {
+    "channel": 6,
+    "hidden": false,
+    "ssid": "Joao Zanardo",
+    "bssid": "ce222650dc18",
+    "rssi": -92,
+    "security": "WPA2-PSK"
+   },
+   {
+    "channel": 3,
+    "hidden": false,
+    "ssid": "ADM",
+    "bssid": "80ea0bab13a1",
+    "rssi": -94,
+    "security": "WPA2-PSK"
+   },
+   {
+    "channel": 1,
+    "hidden": false,
+    "ssid": "FLAVIO",
+    "bssid": "24fd0d16c7b2",
+    "rssi": -95,
+    "security": "WPA/WPA2"
+   }
+  ]
+ },
+ "scans_simultaneos": {
+  "s1": 7,
+  "s2": 8,
+  "ambos_nao_vazios": true
+ },
+ "pagina_html": "ok (título e tabela renderizados)"
+}
